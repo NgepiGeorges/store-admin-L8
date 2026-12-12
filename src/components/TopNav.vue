@@ -1,10 +1,15 @@
+<!--
+  AI DISCLOSURE: Adapted from the course starter code with help from Claude (Anthropic, 2026).
+  Reviewed by Georges Ndongmo Ngepi (CST8915 Final Project). Change: Best Buy prototype branding
+  (original logo drawing and text; this is a student prototype, not the real Best Buy website).
+-->
 <template>
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/images/store-logo.svg" alt="Store logo">
+        <span class="brand">Best Buy<small>Employee portal (prototype)</small></span>
       </a>
-      Admin Portal
     </div>
     <ul class="nav-links" :class="{ 'nav-links--open': isNavOpen }">
       <li><router-link to="/orders" @click="closeNav">Orders</router-link></li>
@@ -40,7 +45,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #333;
+  background-color: #0a2a66;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -54,9 +59,32 @@ nav {
   font-weight: bold;
 }
 
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: left;
+}
+
+.brand small {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #ffe08a;
+}
+
 nav img {
-  padding-right: 15px;
-  width: 100px;
+  padding-right: 0;
+  width: 48px;
   height: auto;
   align-self: center;
 }
@@ -117,7 +145,7 @@ nav img {
     top: 100%;
     left: 0;
     right: 0;
-    background-color: #333;
+    background-color: #0a2a66;
     padding: 1rem;
   }
 
